@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taller de repostería | Dulce Inspiración</title>
+<meta name="description" content="Aprende repostería desde cero con clases online paso a paso. 8 módulos, 6 bonos, acceso de por vida y garantía de 7 días.">
+<meta property="og:title" content="Hornea sin miedo desde tu primera torta">
+<meta property="og:description" content="Taller online de repostería paso a paso, con 6 bonos, acceso de por vida y garantía de 7 días.">
+<meta property="og:image" content="https://pasteles-con-arte.vercel.app/assets/og.jpg">
+<meta property="og:url" content="https://pasteles-con-arte.vercel.app/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#3b130b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 30C8 26 3 17 5 11c2-5 8-4 11-2 3-2 9-3 11 2 2 6-3 15-11 19z' fill='%23d8182f'/%3E%3Cpath d='M16 10c-4 0-7-2-8-5 3-1 5 0 6 1l2-5 2 5c1-1 3-2 6-1-1 3-4 5-8 5z' fill='%23287a3c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800&family=Shrikhand&display=swap">
+<link rel="preload" as="image" href="assets/portada.jpg">
+<style>
+:root{color-scheme:light;--pink:#ff9dbd;--choc:#3b130b;--blue:#1238c9;--red:#d8182f;--van:#fff0cf;--car:#f0a545;
+  --gut:max(5vw,18px);--big:'Shrikhand','Cooper Black',Georgia,serif;
+  --drip:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='110'%3E%3Cpath fill='%233b130b' d='M0 0V16H14Q26 16 26 28V40A14 14 0 0 0 54 40V28Q54 16 66 16H70Q82 16 82 28V70A18 18 0 0 0 118 70V28Q118 16 130 16H141Q153 16 153 28V34A12 12 0 0 0 177 34V28Q177 16 189 16H193Q205 16 205 28V88A20 20 0 0 0 245 88V28Q245 16 257 16H265Q277 16 277 28V46A13 13 0 0 0 303 46V28Q303 16 315 16H322Q334 16 334 28V62A16 16 0 0 0 366 62V28Q366 16 378 16H400V0Z'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:58px}
+body{margin:0;background:#fff;color:var(--choc);font:17px/1.55 'Albert Sans',system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,figure{margin:0}
+ul{padding:0;list-style:none}
+h1,h2,h3{font-family:var(--big);font-weight:400;text-wrap:balance}
+h1{font-size:clamp(46px,6.2vw,92px);line-height:1}
+h2{font-size:clamp(35px,4.5vw,62px);line-height:1.06}
+h3{font-size:24px;line-height:1.15}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--choc);outline-offset:3px;border-radius:8px}
+[hidden]{display:none!important}
+.band{position:relative;padding:clamp(60px,7vw,108px) var(--gut)}
+.in{max-width:1240px;margin-inline:auto}
+.lead{font-size:clamp(18px,1.5vw,21px);max-width:52ch;margin-top:18px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* Glaseado que chorrea desde el borde superior */
+.drip{padding-top:clamp(130px,13vw,190px)}
+.drip::before{content:"";position:absolute;inset:-1px 0 auto;height:110px;background:var(--drip) 50% 0 repeat-x;pointer-events:none}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:66px;padding:14px 34px;border-radius:99px;border:0;background:var(--blue);color:#fff;
+  font:800 clamp(19px,1.6vw,22px)/1.15 'Albert Sans',sans-serif;text-align:center;text-decoration:none;box-shadow:inset 0 -6px 0 #0a2389;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-3px);box-shadow:inset 0 -6px 0 #0a2389,0 10px 20px #3b130b40}
+.btn:active{transform:translateY(2px);box-shadow:inset 0 -2px 0 #0a2389}
+.dark .btn{background:var(--pink);color:var(--choc);box-shadow:inset 0 -6px 0 #e56c94}
+
+/* Precio con banderita: todo sale del font-size de .deal */
+.deal{display:flex;width:max-content;max-width:100%;font-size:150px}
+.deal>*{flex:none}
+.price{display:flex;align-items:flex-start;font-family:var(--big);line-height:.8}
+.price small{font-size:.44em;line-height:1;margin-right:.04em}
+.side{position:relative;display:flex;flex-direction:column;align-items:flex-start;margin-left:.1em}
+.side::before{content:"";position:absolute;left:0;top:-.1em;height:.62em;width:max(.026em,3px);border-radius:9px;background:var(--car)}
+.was{background:var(--red);color:#fff;padding:.42em 1.5em .5em .7em;margin:0 0 0 max(.026em,3px);font:800 max(.105em,15px)/1 'Albert Sans',sans-serif;clip-path:polygon(0 0,100% 0,88% 50%,100% 100%,0 100%);transform-origin:0 50%}
+.was s{display:block;position:relative;text-decoration:none;font:400 1.75em/1 var(--big);white-space:nowrap;margin-top:.1em}
+.was s::after{content:"";position:absolute;left:-4%;right:-4%;top:48%;height:.11em;border-radius:9px;background:var(--choc);transform:rotate(-8deg)}
+.side b{font:800 max(.15em,18px)/1 'Albert Sans',sans-serif;margin:auto 0 .1em .5em}
+
+/* Barra superior: la línea de caramelo se acorta con las horas del día */
+#top{position:sticky;top:0;z-index:8;height:58px;background:var(--choc);color:#fff;display:flex;align-items:center;justify-content:center;gap:16px;padding:0 14px 5px;text-decoration:none;font-weight:600;white-space:nowrap}
+#top strong{font:400 23px/1 var(--big);color:var(--pink)}
+#top i{font-style:normal;white-space:pre}
+#top .clock{flex:none;display:flex;gap:5px;font:800 20px/1 'Albert Sans',sans-serif;font-variant-numeric:tabular-nums}
+#top .clock b{width:38px;padding:7px 0;border-radius:99px;background:var(--van);color:var(--choc);text-align:center}
+#top .clock b:last-child{background:var(--red);color:#fff}
+#top .line{position:absolute;left:0;bottom:0;height:5px;width:var(--queda,100%);background:var(--car);border-radius:0 5px 5px 0}
+#top .line svg{position:absolute;right:-12px;bottom:-8px;width:25px;height:25px;animation:sway 2.4s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}
+
+/* Portada */
+.hero{position:relative;background:#fff;padding:0 var(--gut)}
+.hero::before{content:"";position:absolute;inset:-1px 0 auto;height:110px;background:var(--drip) 50% 0 repeat-x}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:clamp(28px,5vw,84px);min-height:min(790px,calc(100vh - 58px))}
+.hero .txt{display:flex;flex-direction:column;padding:128px 0 44px}
+.logo{font:400 25px/1 var(--big);color:var(--red)}
+.hero h1{margin-top:auto;padding-top:18px}
+.buy{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-block:62px auto}
+.buy .deal{font-size:clamp(100px,11.4vw,172px);flex:none}
+.act{text-align:center}
+.act .btn{padding-inline:clamp(18px,2.2vw,34px)}
+.act p{margin-top:12px;font-weight:600;font-size:15px;line-height:1.35}
+.hero .vid{z-index:2;align-self:end;width:100%;margin:108px 0 42px;border:10px solid var(--choc)}
+
+/* Videos */
+.vid{position:relative;aspect-ratio:9/16;border-radius:40px;overflow:hidden;background:var(--choc)}
+.vid video{display:block;width:100%;height:100%;object-fit:cover}
+/* En pantalla completa se ve el video entero, sin recortar */
+.vid video:fullscreen{object-fit:contain;background:#000;transform:none!important}
+.vid video:-webkit-full-screen{object-fit:contain;background:#000;transform:none!important}
+.vid button{position:absolute;inset:0;width:100%;border:0;padding:0 0 22px;background:linear-gradient(#3b130b00 64%,#3b130bd9);color:#fff;cursor:pointer;display:flex;align-items:flex-end;justify-content:center;gap:12px;font:800 18px/1.2 'Albert Sans',sans-serif}
+.vid button::before{content:"";width:54px;height:54px;flex:none;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M9 6.5v11a1 1 0 0 0 1.5.8l8.5-5.5a1 1 0 0 0 0-1.6L10.5 5.7A1 1 0 0 0 9 6.5z'/%3E%3C/svg%3E") center/32px no-repeat}
+.vid button span{min-height:54px;display:flex;align-items:center}
+.vid button:focus-visible{outline:4px solid #fff;outline-offset:-10px;border-radius:32px}
+.vid.on button{display:none}
+
+/* Cifras */
+.nums{background:var(--red);color:#fff;padding:30px 0;overflow:hidden}
+.track{display:flex;width:max-content;animation:run 40s linear infinite}
+.nums:hover .track{animation-play-state:paused}
+@keyframes run{to{transform:translateX(-25%)}}
+.nums ul{display:flex;flex:none}
+.nums li{flex:none;display:flex;align-items:center;gap:14px;padding-right:clamp(44px,5vw,80px);font-weight:700;font-size:18px;line-height:1.2}
+.nums span{max-width:9ch}
+.nums b{font:400 clamp(52px,5.4vw,78px)/1 var(--big);color:var(--van)}
+
+/* Recetas */
+.food .grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:clamp(280px,33vw,430px) clamp(210px,22vw,290px);gap:18px;margin-top:44px}
+.food figure{grid-column:span 2;position:relative;border-radius:36px;overflow:hidden}
+.food figure:first-child{grid-column:span 4}
+.food img{width:100%;height:100%;object-fit:cover}
+.food figcaption{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:99px;padding:8px 18px 9px;font:400 19px/1.2 var(--big)}
+.menu{display:flex;flex-wrap:wrap;gap:8px 34px;margin-top:40px;font:400 clamp(21px,2.2vw,30px)/1.25 var(--big);color:var(--red)}
+.menu li::before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--pink);margin-right:12px;vertical-align:middle}
+
+/* Testimonios */
+.talk{background:var(--blue);color:#fff}
+.talk .row{display:grid;grid-template-columns:repeat(3,minmax(0,340px));justify-content:space-between;gap:28px;margin-top:44px}
+.talk figcaption{font:400 24px/1.22 var(--big);margin-top:18px;text-wrap:balance}
+.dots{display:none}
+
+/* Temario: una torta de ocho pisos */
+.cake summary small{display:block;font:700 14px/1.3 'Albert Sans',sans-serif;margin-bottom:3px}
+.plan{background:var(--van)}
+.plan .head{text-align:center}
+.plan .lead{margin-inline:auto}
+.cake{max-width:940px;margin:112px auto 0;position:relative}
+.cake>svg{position:absolute;left:50%;top:-78px;width:76px;margin-left:-38px}
+.cake details{width:var(--w);margin-inline:auto;background:var(--c);color:var(--t);border-radius:26px;margin-top:-4px;position:relative;border-bottom:9px solid #fff}
+.cake summary{min-height:88px;padding:18px 30px}
+.cake .open{padding:0 30px 26px}
+.cake li{padding:4px 0 4px 24px;position:relative}
+.cake li::before{content:"";position:absolute;left:3px;top:.78em;width:9px;height:9px;border-radius:50%;background:currentColor}
+.cake ul{margin-top:10px;font-weight:600}
+.plate{height:24px;background:#fff;border-radius:99px;margin:0 -26px;box-shadow:0 7px 0 #eccb8f}
+.stand{width:190px;height:58px;margin:7px auto 0;background:#eccb8f;clip-path:polygon(26% 0,74% 0,66% 60%,100% 100%,0 100%,34% 60%)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:18px;cursor:pointer;list-style:none;font:400 clamp(21px,2.1vw,27px)/1.18 var(--big)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;font:700 34px/.7 'Albert Sans',sans-serif}
+details[open] summary::after{content:"–"}
+.cake :focus-visible{outline-color:var(--blue);border-radius:26px}
+
+/* Bonos: tarjetas con borde de pirotín */
+.bonus{background:var(--pink)}
+.bonus .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px}
+.bonus ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 20px;margin-top:46px}
+.bonus li{background:#fff;padding:40px 24px 26px;border-radius:0 0 30px 30px;-webkit-mask:radial-gradient(circle at 50% 14px,#000 13.5px,#0000 14px) 0 0/28px 14px repeat-x,linear-gradient(#000 0 0) 0 13px/100% calc(100% - 13px) no-repeat;mask:radial-gradient(circle at 50% 14px,#000 13.5px,#0000 14px) 0 0/28px 14px repeat-x,linear-gradient(#000 0 0) 0 13px/100% calc(100% - 13px) no-repeat}
+.bonus li h3{color:var(--red)}
+.bonus li p{margin-top:8px;font-size:16px;line-height:1.5}
+
+/* Para quién */
+.who .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,76px);align-items:center}
+.who img{width:100%;border-radius:36px}
+.who ul{margin-top:24px}
+.who li{padding:14px 0 14px 44px;position:relative;font-size:18px;border-bottom:2px dotted #e3b7a6}
+.who svg{position:absolute;left:0;top:14px;width:28px;height:28px}
+.who .no{margin-top:22px;font-size:16px}
+
+/* Oferta */
+.offer{background:var(--choc);color:#fff}
+.offer .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,84px);align-items:center}
+.offer .box{border-radius:36px;width:100%}
+.offer .note{font-size:14px;margin-top:10px;color:#f0cfc4}
+.offer .deal{color:var(--van);font-size:clamp(150px,16.5vw,236px);margin:44px 0 34px}
+.offer .side b{color:#fff}
+.once{font:400 26px/1.2 var(--big);color:var(--pink)}
+.offer .list{margin:18px 0 30px;columns:2;column-gap:30px}
+.offer li{break-inside:avoid;padding:6px 0 6px 32px;position:relative}
+.offer li svg{position:absolute;left:0;top:8px;width:21px;height:21px}
+.offer .btn{width:100%;min-height:78px;font-size:clamp(21px,2vw,26px)}
+.dark :focus-visible{outline-color:#fff}
+.pay{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:22px;font-size:15px}
+.pay img{width:210px;height:52px;object-fit:cover;object-position:50% 38%;border-radius:12px}
+.timer{margin-bottom:28px}
+.timer p{font-weight:700;margin-bottom:10px}
+.timer div{display:flex;gap:10px}
+.timer span{width:92px;aspect-ratio:1;display:grid;place-content:center;border-radius:50%;background:var(--van);color:var(--choc);text-align:center;font-size:14px;font-weight:700;line-height:1.15}
+.timer b{font:800 36px/1 'Albert Sans',sans-serif;font-variant-numeric:tabular-nums}
+.timer span:last-child{background:var(--red);color:#fff}
+
+.safe{background:var(--van)}
+.safe .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,5vw,72px);align-items:center;max-width:1080px}
+.safe img{width:clamp(180px,22vw,280px)}
+.split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:start}
+#faq details{border-bottom:2px dotted #d59a86}
+#faq summary{padding:20px 0;min-height:44px;font:800 clamp(18px,1.6vw,21px)/1.3 'Albert Sans',sans-serif}
+#faq p{padding-bottom:22px;max-width:62ch}
+
+/* Pago */
+.end{background:var(--pink)}
+.end .in{display:grid;grid-template-columns:minmax(0,1fr) min(500px,46%);gap:clamp(36px,5vw,96px);align-items:center}
+.end .deal{font-size:clamp(120px,13vw,196px);margin:48px 0 34px}
+.inc{font-weight:600}
+.inc li{padding:6px 0 6px 34px;position:relative}
+.inc svg{position:absolute;left:0;top:8px;width:22px;height:22px}
+.pay-card{background:#fff;border-radius:36px;padding:clamp(20px,2.6vw,34px)}
+.foto{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 50%;border-radius:24px}
+.item{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin:20px 0}
+/* Botón que lleva a Hotmart */
+.pay-card .go{width:100%;min-height:84px;gap:16px;font-size:clamp(23px,2.2vw,28px)}
+.go::after{content:"";flex:none;width:42px;height:42px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231238c9' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/24px no-repeat;animation:ir 1.6s ease-in-out infinite}
+@keyframes ir{50%{transform:translateX(7px)}}
+.seguro{margin-top:22px;text-align:center;font-size:15px;line-height:1.4;text-wrap:balance}
+.cards{width:210px;height:52px;object-fit:cover;object-position:50% 38%;margin:12px auto 0}
+.item b{display:block;font:400 21px/1.15 var(--big)}
+.item span{font-size:15px}
+.item strong{margin-left:auto;flex:none;font:400 clamp(20px,2.1vw,27px)/1 var(--big);white-space:nowrap}
+footer{background:var(--choc);color:#f6ddd4;padding:40px var(--gut);font-size:14px}
+footer .in{max-width:900px;text-align:center}
+footer strong{font:400 22px/1 var(--big);color:var(--pink)}
+footer p+p{margin-top:12px}
+footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 24px;margin-top:12px}
+footer nav a{padding:10px 0}
+
+/* Oferta flotante y notificaciones */
+#bar{position:fixed;right:24px;bottom:24px;z-index:9;display:flex;align-items:center;gap:22px;background:var(--choc);color:#fff;border-radius:34px;padding:18px 18px 16px 26px;box-shadow:0 12px 34px #3b130b66,0 0 0 3px #fff;transform:translateY(170%);visibility:hidden;transition:transform .4s cubic-bezier(.3,1.3,.5,1),visibility .4s}
+#bar.on:not(.quiet){transform:none;visibility:visible}
+#bar .deal{font-size:70px;color:var(--van)}
+#bar .was{font-size:13px}
+#bar .side b{display:none}
+#bar .btn{min-height:56px;padding:10px 28px;font-size:19px}
+#bar .left{font-size:14px;font-weight:600;text-align:center;margin-top:6px;line-height:1.25;white-space:nowrap}
+#toast{position:fixed;left:24px;bottom:24px;z-index:10;width:min(370px,calc(100vw - 24px));display:flex;align-items:center;gap:14px;background:#fff;border-radius:99px;padding:10px 12px 10px 10px;box-shadow:0 12px 34px #3b130b55;transform:translateY(170%);visibility:hidden;transition:transform .4s cubic-bezier(.3,1.3,.5,1),visibility .4s}
+#toast.on{transform:none;visibility:visible}
+#toast img{flex:none;width:62px;height:62px;border-radius:50%;object-fit:cover}
+#toast div{flex:1}
+#toast b{display:block;font:400 18px/1.15 var(--big)}
+#toast span{display:block;font-size:15px;line-height:1.3;margin-top:2px}
+#toast button{flex:none;width:44px;height:44px;border:0;background:none;color:inherit;font:700 26px/1 'Albert Sans',sans-serif;cursor:pointer}
+
+@media(max-width:1200px){.buy{flex-direction:column;align-items:flex-start;gap:30px}}
+@media(max-width:900px){
+  #toast{bottom:auto;top:76px;transform:translateY(-170%)}
+  .hero .in{grid-template-columns:1fr;min-height:0;gap:0}
+  .hero .txt{padding:112px 0 0}
+  .hero h1{margin-top:0}
+  .buy{margin-block:40px 0}
+  .deal{font-size:min(28vw,220px)!important}
+  #bar .deal{font-size:64px!important}
+  .was{font-size:max(.14em,13px)}
+  .hero .vid{width:min(80vw,370px);justify-self:center;margin:44px 0 48px}
+  .bonus ul{grid-template-columns:1fr 1fr}
+  .split,.who .in,.offer .in,.end .in{grid-template-columns:1fr}
+  .offer .in>div:last-child{max-width:420px;margin-inline:auto}
+  footer{padding-bottom:120px}
+}
+@media(max-width:700px){
+  #top{font-size:14px;gap:9px;justify-content:space-between}
+  #top strong{font-size:19px}
+  #top .say{margin-left:auto}
+  #top .say i{display:none}
+  #top .say span{display:inline-block}
+  #top .say span::first-letter{text-transform:uppercase}
+  #top .clock{font-size:17px;gap:4px}
+  #top .clock b{width:33px}
+  .food .grid{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:auto;gap:12px}
+  .food figure{grid-column:span 1;aspect-ratio:1;border-radius:28px}
+  .food figure:first-child,.food .w{grid-column:span 2;aspect-ratio:16/10}
+  .food figcaption{left:10px;bottom:10px;font-size:16px;padding:6px 14px 7px}
+  .talk h2{text-align:center}
+  .talk .row{--w:min(76vw,310px);display:flex;justify-content:flex-start;gap:0;margin:26px calc(var(--gut)*-1) 0;padding:10px calc((100vw - var(--w))/2) 6px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .talk .row::-webkit-scrollbar{display:none}
+  .talk figure{flex:0 0 var(--w);scroll-snap-align:center;scroll-snap-stop:always;text-align:center;transform:scale(.86);opacity:.55;transition:transform .3s,opacity .3s}
+  .talk figure.cur{transform:none;opacity:1}
+  .talk figcaption{padding-inline:6px}
+  .dots{display:flex;justify-content:center;margin-top:8px}
+  .dots button{width:44px;height:44px;border:0;background:none;padding:0;display:grid;place-items:center;cursor:pointer}
+  .dots button::after{content:"";width:12px;height:12px;border-radius:9px;background:#fff;opacity:.45;transition:width .25s,opacity .25s}
+  .dots button[aria-current=true]::after{width:32px;opacity:1;background:var(--pink)}
+  .cake details{width:calc(100% - (100% - var(--w))*.42)}
+  .cake summary{padding:16px 20px;min-height:78px}
+  .cake .open{padding:0 20px 22px}
+  .plate{margin-inline:-8px}
+  #bar{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));justify-content:space-between;gap:10px;padding:16px 12px 13px 20px;border-radius:30px}
+  #bar .deal{font-size:54px!important}
+  #bar .btn{min-height:52px;padding:8px 22px;white-space:nowrap}
+  #toast{left:12px;right:12px;width:auto;top:72px;transform:translateY(-220%)}
+}
+@media(max-width:560px){
+  .buy{align-items:stretch}
+  .act .btn{width:100%}
+  .bonus ul{grid-template-columns:1fr;gap:16px}
+  .offer .list{columns:1}
+  .safe .in{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .safe img{order:-1}
+}
+@media(max-width:400px){
+  #top strong i{display:none}
+  #top{font-size:13px;gap:7px}
+  #top .clock b{width:29px}
+  #top .clock{font-size:15px;gap:3px}
+  #bar{padding-inline:14px 10px;gap:6px}
+  #bar .deal{font-size:39px!important}
+  #bar .was{font-size:11px;padding-right:1em}
+  #bar .btn{padding-inline:13px;font-size:17px}
+  .timer span{width:auto;flex:1;max-width:92px}
+  .timer div{gap:7px}
+  .timer b{font-size:30px}
+}
+/* Animación al pasar el cursor (solo con mouse) */
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .vid,.vid video,.vid button::before,.food img,.food figcaption,.who img,.offer .box,.safe img,.bonus li,.was{transition:transform .4s cubic-bezier(.3,1.5,.5,1)}
+  .food figure:hover img{transform:scale(1.07)}
+  .food figure:hover figcaption{transform:translateY(-6px) rotate(-3deg)}
+  .talk figure:hover .vid:not(.on){transform:translateY(-10px) rotate(1.5deg)}
+  .hero .vid:not(.on):hover{transform:translateY(-10px) rotate(1.2deg)}
+  .vid:not(.on):hover video{transform:scale(1.05)}
+  .vid:hover button::before{transform:scale(1.18)}
+  .who img:hover{transform:scale(1.03) rotate(1deg)}
+  .offer .box:hover{transform:translateY(-12px) rotate(1.5deg)}
+  .safe img:hover{transform:rotate(-10deg) scale(1.07)}
+  .bonus li:hover{transform:translateY(-8px)}
+  .deal:hover .was{transform:skewY(-5deg)}
+}
+@media(prefers-reduced-motion:reduce){.go::after{animation:none}html{scroll-behavior:auto}.btn,#bar,#toast,.talk figure{transition:none}.track,#top svg{animation:none}.track{width:auto}.track ul{flex:1 1 auto;flex-wrap:wrap;gap:18px 0;padding-inline:var(--gut)}.track ul+ul{display:none}}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1649387193141780');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=1649387193141780&ev=PageView&noscript=1"
+/></noscript>
+
+<a id="top" href="#pago" hidden>
+  <strong></strong><span class="say"></span><span class="clock" role="timer"></span>
+  <span class="line" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 30C8 26 3 17 5 11c2-5 8-4 11-2 3-2 9-3 11 2 2 6-3 15-11 19z" fill="#d8182f"/><path d="M16 10c-4 0-7-2-8-5 3-1 5 0 6 1l2-5 2 5c1-1 3-2 6-1-1 3-4 5-8 5z" fill="#5cb56a"/><g fill="#ffd9a0"><circle cx="11" cy="15" r="1.1"/><circle cx="17" cy="14" r="1.1"/><circle cx="22" cy="16" r="1.1"/><circle cx="14" cy="20" r="1.1"/><circle cx="19" cy="21" r="1.1"/></g></svg></span>
+</a>
+
+<header class="hero"><div class="in">
+  <div class="txt">
+    <span class="logo">Dulce Inspiración</span>
+    <h1>Hornea sin miedo desde tu primera torta</h1>
+    <p class="lead">Taller online de repostería, paso a paso. Aprendes medidas, temperaturas y técnicas en tu propia cocina, con tu horno de casa.</p>
+    <div class="buy">
+      <div class="deal"></div>
+      <div class="act"><a class="btn" href="#oferta">Quiero empezar hoy</a><p>Pago único. Garantía de 7 días.</p></div>
+    </div>
+  </div>
+  <div class="vid" data-desde="0">
+    <video id="loop" src="assets/portada.mp4" poster="assets/portada.jpg" muted loop autoplay playsinline aria-label="Pareja con delantal rojo mostrando un cheesecake de fresa en su cocina"></video>
+    <button type="button"><span>Ver video con sonido</span></button>
+  </div>
+</div></header>
+
+<main>
+<section class="nums" aria-label="El taller en cifras">
+  <div class="track"><ul>
+    <li><b>8</b><span>módulos paso a paso</span></li>
+    <li><b>50+</b><span>clases grabadas en HD</span></li>
+    <li><b>6</b><span>bonos incluidos</span></li>
+    <li><b>24/7</b><span>acceso de por vida</span></li>
+    <li><b>7</b><span>días de garantía</span></li>
+  </ul></div>
+</section>
+
+<section class="band food"><div class="in">
+  <h2>Sabor por dentro, arte por fuera</h2>
+  <div class="grid">
+    <figure><img loading="lazy" src="assets/galleta.webp" width="1080" height="670" alt="Manos partiendo una galleta de chocolate con caramelo derretido"><figcaption>Rellenos que sorprenden</figcaption></figure>
+    <figure><img loading="lazy" src="assets/torta.webp" width="440" height="440" alt="Torta de chocolate en capas con glaseado"><figcaption>Mucho chocolate</figcaption></figure>
+    <figure><img loading="lazy" src="assets/limon.webp" width="620" height="460" alt="Tartaletas de limón con merengue dorado"><figcaption>Acabados delicados</figcaption></figure>
+    <figure class="w"><img loading="lazy" src="assets/cheesecake.webp" width="1080" height="600" alt="Cheesecake cubierto de fresas junto a un plato de brownies"><figcaption>Decoración con estilo</figcaption></figure>
+    <figure class="w"><img loading="lazy" src="assets/cupcakes.webp" width="1000" height="560" alt="Bandeja con seis cupcakes con crema y fresa"><figcaption>Detalles que enamoran</figcaption></figure>
+  </div>
+  <p class="lead" style="margin:40px 0 0;font-weight:700">En el curso encuentras:</p>
+  <ul class="menu" style="margin-top:14px" aria-label="Contenido del curso"><li>Cake de vainilla</li><li>Cake de chocolate</li><li>Cake frutal</li><li>Ganache de maracuyá</li><li>Brigadeiro de nido y nutella</li><li>Flores naturales</li><li>Adornos de chocolate</li></ul>
+</div></section>
+
+<section class="band talk dark" id="testimonios"><div class="in">
+  <h2>Testimonios</h2>
+  <div class="row" id="videos"></div>
+  <div class="dots" id="dots" role="group" aria-label="Elegir video"></div>
+</div></section>
+
+<section class="band plan"><div class="in">
+  <div class="head">
+    <h2>Tu taller, piso por piso</h2>
+    <p class="lead">Cada módulo sostiene al siguiente. Toca un piso para ver qué aprendes.</p>
+  </div>
+  <div class="cake">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 30C8 26 3 17 5 11c2-5 8-4 11-2 3-2 9-3 11 2 2 6-3 15-11 19z" fill="#d8182f"/><path d="M16 30c8-4 13-13 11-19-1-2-2-3-4-3 1 8-3 16-9 21z" fill="#ad0f24"/><path d="M16 10c-4 0-7-2-8-5 3-1 5 0 6 1l2-5 2 5c1-1 3-2 6-1-1 3-4 5-8 5z" fill="#287a3c"/><g fill="#ffd9a0"><circle cx="9" cy="13" r=".8"/><circle cx="14" cy="14" r=".8"/><circle cx="19" cy="13" r=".8"/><circle cx="23" cy="15" r=".8"/><circle cx="12" cy="19" r=".8"/><circle cx="17" cy="19" r=".8"/><circle cx="16" cy="24" r=".8"/></g></svg>
+    <div id="mods"></div>
+    <div class="plate"></div><div class="stand"></div>
+  </div>
+</div></section>
+
+<section class="band bonus"><div class="in">
+  <div class="top"><h2>6 bonos sin pagar más</h2><p class="lead" style="margin:0;max-width:34ch">Todo esto viene con tu inscripción.</p></div>
+  <ul id="bonos"></ul>
+</div></section>
+
+<section class="band who"><div class="in">
+  <img loading="lazy" src="assets/pareja.webp" width="960" height="720" alt="Mujer y hombre con delantal rojo sentados frente a un cheesecake y una torta de chocolate">
+  <div>
+    <h2>Es para ti si…</h2>
+    <ul data-check="#d8182f">
+      <li>Nunca has horneado y quieres que te expliquen desde el principio.</li>
+      <li>Sigues recetas sueltas y una torta sube, pero la siguiente se hunde.</li>
+      <li>No quieres alquilar un local ni comprar un horno industrial.</li>
+      <li>Te gustaría vender por encargo y no sabes cuánto cobrar.</li>
+    </ul>
+    <p class="no">Necesitas practicar: el taller te guía paso a paso, pero no garantiza ventas ni ingresos.</p>
+  </div>
+</div></section>
+
+<section class="band offer dark" id="oferta"><div class="in">
+  <div>
+    <h2>Todo el taller por un solo pago</h2>
+    <div class="deal"></div>
+    <p class="once">Pagas una vez y es tuyo de por vida</p>
+    <ul class="list" data-check="#ff9dbd">
+      <li>8 módulos en video</li>
+      <li>Más de 50 clases grabadas en HD</li>
+      <li>6 bonos incluidos</li>
+      <li>Comunidad privada para tus dudas</li>
+      <li>Acceso por correo tras el pago</li>
+      <li>Garantía de 7 días</li>
+    </ul>
+    <div class="timer" role="timer" hidden><p></p><div></div></div>
+    <a class="btn" data-pay href="#pago">Quiero mi taller ahora</a>
+    <div class="pay"><img loading="lazy" src="assets/tarjetas.png" width="556" height="168" alt="Visa, Mastercard, American Express y Diners Club"><span>Pago seguro procesado por Hotmart</span></div>
+  </div>
+  <div>
+    <img class="box" loading="lazy" src="assets/curso.webp" width="960" height="1280" alt="Presentación del curso de repostería con sus clases y su guía de recetas">
+    <p class="note">Imagen ilustrativa. El taller y los bonos son 100% digitales.</p>
+  </div>
+</div></section>
+
+<section class="band safe drip"><div class="in">
+  <div>
+    <h2>Pruébalo 7 días. Si no te gusta, te devolvemos tu dinero</h2>
+    <p class="lead">Entra, mira las clases y hornea tu primera receta. Si no es lo que esperabas, pide el reembolso dentro de los 7 días posteriores a tu compra.</p>
+  </div>
+  <img loading="lazy" src="assets/garantia.webp" width="426" height="426" alt="Sello de garantía de 7 días">
+</div></section>
+
+<section class="band"><div class="in split">
+  <div><h2>Preguntas frecuentes</h2>
+    <p class="lead" id="wa" hidden>¿Tienes otra duda? <a target="_blank" rel="noopener">Escríbenos por WhatsApp</a>.</p></div>
+  <div id="faq"></div>
+</div></section>
+
+<section class="band end" id="pago"><div class="in">
+  <div>
+    <h2>Tu próxima torta empieza aquí</h2>
+    <p class="lead">Entra hoy y hornea tu primera receta esta misma semana.</p>
+    <div class="deal"></div>
+    <div class="timer" role="timer" hidden><p></p><div></div></div>
+    <ul class="inc" data-check="#b30f24">
+      <li>Taller completo y 6 bonos</li>
+      <li>Acceso de por vida, en tu correo</li>
+      <li>7 días para pedir tu reembolso</li>
+    </ul>
+  </div>
+  <div class="pay-card">
+    <img class="foto" loading="lazy" src="assets/cheesecake.webp" width="1080" height="600" alt="Cheesecake cubierto de fresas">
+    <div class="item"><div><b>Taller de repostería</b><span>Con 6 bonos incluidos</span></div><strong data-short></strong></div>
+    <a class="btn go" data-pay href="#pago">Comprar ahora</a>
+    <p class="seguro">Pagas en la página segura de Hotmart y recibes el acceso en tu correo.</p>
+    <img class="cards" loading="lazy" src="assets/tarjetas.png" width="556" height="168" alt="Visa, Mastercard, American Express y Diners Club">
+  </div>
+</div></section>
+</main>
+
+<footer><div class="in">
+  <p><strong>Dulce Inspiración</strong></p>
+  <p>Taller online de repostería. Los resultados dependen de la práctica y dedicación de cada persona. Este sitio no pertenece a Meta ni a Hotmart, y no está avalado por ellos. Hotmart procesa el pago.</p>
+  <nav id="legal" aria-label="Legal"></nav>
+</div></footer>
+
+<div id="bar" class="dark" role="region" aria-label="Oferta">
+  <div class="deal"></div>
+  <div><a class="btn" data-pay href="#pago">Lo quiero</a><p class="left" hidden></p></div>
+</div>
+<div id="toast"><img alt="" width="62" height="62" src="assets/torta.webp"><div role="status"><b></b><span></span></div><button type="button" aria-label="Cerrar notificaciones">×</button></div>
+
+<script src="config.js"></script>
+<script>
+{
+const C = window.CONFIG || {}, $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
+const calma = matchMedia("(prefers-reduced-motion:reduce)").matches;
+const el = (t,x) => Object.assign(document.createElement(t),{textContent:x});
+
+const mods = [
+  ["Fundamentos para triunfar",["Bienvenida y presentación de la experta","Cómo usar la plataforma y acceder al grupo de soporte","Recetario descargable","Materiales y herramientas esenciales","Mise en place"]],
+  ["Experta de las masas",["Por qué utilizar batidos pesados","Receta base cake de vainilla","Receta base cake de chocolate","Receta base cake frutal y reformulaciones","Consejos para conservación sin refrigeración"]],
+  ["Rellenos infalibles",["Tipos de rellenos infalibles","Ganache de chocoberry","Ganache de maracuyá","Brigadeiro de nido y nutella","Métodos de conservación sin refrigeración"]],
+  ["Los secretos del ganache",["Por qué el ganache es la cubierta más resistente al calor","Elaboración de ganache vegetal, versión blanco","Elaboración de ganache vegetal, versión dark","Modificaciones a la formulación según tu clima","Cómo recuperar tu ganache si se te corta","Uso de colorantes y colorimetría","Consejos de conservación y reutilización"]],
+  ["Estructuración y montaje",["Uso del nivelador y separación de capas","Elección de bases y cómo fijar el pastel a la base","Preparación de almíbar básico","Pasos para armar y rellenar las capas","Soportes internos en un pastel","Aplicación de capa cubre migas por mangueado","Técnica de alisado perfecto","Técnica de bordes perfectos en crema","Cubierta final, método espatulado","Técnica de bordes rústicos"]],
+  ["Floral Chic Cake",["Coloración del ganache y aplicación de capa final","Técnica de stencil","Texturización con ganache y aplicación de sprinkles","Preparación de las flores naturales","Colocación de las flores en el pastel","Elaboración y aplicación de pan de oro","Aplicación del topper y detalles finales"]],
+  ["Chocolate Lover Cake",["Aplicación de cubierta final con ganache dark","Primera capa dimensional, acabado plain","Segunda capa dimensional, acabado texturizado","Elaboración de adornos en chocolatería","Aplicación de adornos y toques finales"]],
+  ["Mermaid Fantasy Cake",["Aplicación de cubierta final, acabado acuarela","Elaboración de burbujas de gelatina","Elaboración de sail de rice paper","Elaboración de adornos de fondant","Elaboración de corales de fondant","Aplicación de adornos y toques finales","Recomendaciones finales y despedida"]]
+];
+const pisos = [["64%","#ff9dbd","#3b130b"],["69%","#6b2a1b","#fff"],["74%","#f6c66f","#3b130b"],["79%","#d8182f","#fff"],["84%","#3b130b","#fff"],["89%","#ff9dbd","#3b130b"],["94%","#6b2a1b","#fff"],["100%","#d8182f","#fff"]];
+const bonos = [
+  ["Masterclass brigadeiros: secretos para rellenos gourmet y rentables","Aprenderás a hacer brigadeiros de calidad premium con texturas irresistibles y sabores innovadores. Descubre cómo hacerlos para venderlos como complemento de tus pasteles, elevar el nivel de tus creaciones y diferenciarte en el mercado."],
+  ["Grupo de alumnos en Telegram","Accede a una comunidad exclusiva donde compartirás dudas, avances y logros con otras pasteleras."],
+  ["Curso express: fotografía para pasteler@s. Cómo hacer que tus pasteles vendan solos","Aprende a tomar fotos irresistibles de tus pasteles solo con tu celular, usando iluminación, fondos y ángulos estratégicos que harán que tus clientes digan «¡lo quiero ya!»."],
+  ["Checklist de organización y producción eficiente","Un sistema probado para planificar mejor tu tiempo, optimizar procesos y lograr que cada pedido sea entregado sin estrés ni contratiempos."],
+  ["Pack de 10 recetas de brigadeiros gourmet: sabores que enamoran y elevarán tus pasteles","Una selección exclusiva de brigadeiros deliciosos y sofisticados, que te servirán tanto para rellenar como para bolear, para que ofrezcas variedad y exclusividad en tus creaciones."],
+  ["Certificado digital avalado por la academia","Una vez que hayas finalizado el curso podrás obtener tu diploma digital de culminación del programa."]
+];
+const faq = [
+  ["¿Cómo hago para acceder al curso?","El acceso es 100% online y puedes acceder desde cualquier parte del mundo desde tu celular, tablet o computador. Cuando hagas tu pago, recibirás en tu correo electrónico un email de parte de Hotmart. Esa es la plataforma donde está alojado el programa. Solo debes seguir las instrucciones que encuentres en ese correo."],
+  ["No tengo computador. ¿Puedo ver el contenido desde el celular?","Sí, puedes ver el programa desde cualquier dispositivo celular o tablet."],
+  ["¿Cuál es el valor en la moneda de mi país?","Da clic en el botón de compra y él te direccionará a la página de pago, allí podrás ver el valor del programa en tu moneda local."],
+  ["¿Mi compra está protegida?","Totalmente, nuestros programas se encuentran respaldados en tecnología, soporte y seguridad por Hotmart, la compañía de productos digitales más grande de habla hispana. Ellos aseguran tu pago y tu dinero por 7 días, en caso de querer un reembolso."],
+  ["¿Cómo se van a resolver mis dudas?","Tendrás acceso de por vida a nuestro Cake Designer Club en Facebook, donde podrás interactuar y compartir con otros miembros y resolver todas tus dudas. Adicional, en cada clase tienes un espacio en la plataforma para dejar tus dudas de cada lección y por allí la profesora te va a responder personalmente."]
+];
+$("#mods").innerHTML = mods.map(([t,l],i)=>`<details${i?"":" open"} style="--w:${pisos[i][0]};--c:${pisos[i][1]};--t:${pisos[i][2]}"><summary><span><small>Módulo ${i+1}</small>${t}</span></summary><div class="open"><ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul></div></details>`).join("");
+$("#bonos").innerHTML = bonos.map(([t,p])=>`<li><h3>${t}</h3><p>${p}</p></li>`).join("");
+$("#faq").innerHTML = faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join("");
+$$("[data-check]").forEach(u=>u.querySelectorAll("li").forEach(li=>li.insertAdjacentHTML("afterbegin",
+  `<svg viewBox="0 0 24 24" fill="none" stroke="${u.dataset.check}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>`)));
+
+// Precio: el mismo bloque se arma en cada lugar con los datos de config.js
+const precio = `${C.simbolo||""}${C.precio||""} ${C.moneda||""}`, antes = C.precioAntes && `${C.simbolo||""}${C.precioAntes}`;
+$$(".deal").forEach(d=>{
+  const p = el("div",""), lado = el("div",""), sr = el("p",antes ? `Antes ${antes}, ahora ${precio}` : precio);
+  sr.className = "sr"; p.className = "price"; lado.className = "side";
+  p.setAttribute("aria-hidden","true"); lado.setAttribute("aria-hidden","true");
+  p.append(el("small",C.simbolo||""),el("span",C.precio||""));
+  if (antes) { const w = el("p","Antes"); w.className = "was"; w.append(el("s",antes)); lado.append(w); }
+  else lado.style.setProperty("display","contents");
+  lado.append(el("b",C.moneda||""));
+  d.append(sr,p,lado);
+});
+$$("[data-short]").forEach(p=>p.textContent=precio);
+
+// Cifras: se repiten para llenar pantallas anchas; el lector de pantalla lee solo la primera
+const track = $(".track"), base = track.firstElementChild;
+for (let i=0;i<3;i++) { const c = base.cloneNode(true); c.setAttribute("aria-hidden","true"); track.append(c); }
+
+// Testimonios: tres partes del mismo video (segundos de inicio y fin en assets/video.mp4)
+const videos = [
+  ["parte1",0,4.7,"“Mi cocina podía ser un negocio y yo sin saberlo”","Mujer con delantal rojo hablando a la cámara junto a un bol de chocolate"],
+  ["parte2",5.4,12,"“Si otros empezaron en casa, ¿por qué no intentarlo yo también?”","Mujer mostrando una bandeja de cupcakes con fresa"],
+  ["parte3",12.1,19.1,"“Con este curso online puedes dar el primer paso”","Pareja mostrando una clase en el celular"]
+];
+$("#videos").innerHTML = videos.map(([f,a,b,t,d])=>`<figure><div class="vid" data-desde="${a}" data-hasta="${b}"><video src="assets/${f}.mp4" poster="assets/${f}.jpg" preload="none" muted loop playsinline aria-label="${d}"></video><button type="button" aria-label="Reproducir con sonido: ${t}"><span>Ver con sonido</span></button></div><figcaption>${t}</figcaption></figure>`).join("");
+// En celular: el video del centro resalta y los puntos indican la posición
+const row = $("#videos"), cards = [...row.children];
+$("#dots").innerHTML = videos.map((v,i)=>`<button type="button" aria-label="Video ${i+1}"></button>`).join("");
+const dots = [...$("#dots").children];
+const mark = () => {
+  const c = row.scrollLeft + row.clientWidth/2, d = cards.map(f=>Math.abs(f.offsetLeft-row.offsetLeft+f.offsetWidth/2-c)), n = d.indexOf(Math.min(...d));
+  cards.forEach((f,i)=>{
+    f.classList.toggle("cur",i===n); dots[i].setAttribute("aria-current",i===n);
+    if (i!==n && row.scrollWidth>row.clientWidth && f.querySelector(".on")) f.querySelector("video").pause();
+  });
+};
+dots.forEach((b,i)=>b.onclick=()=>row.scrollTo({left:cards[i].offsetLeft-cards[0].offsetLeft,behavior:calma?"auto":"smooth"}));
+row.addEventListener("scroll",mark,{passive:true}); addEventListener("resize",mark); mark();
+
+$$(".vid").forEach(b=>{
+  const v = b.querySelector("video"), desde = +b.dataset.desde, hasta = +b.dataset.hasta || 0;
+  b.querySelector("button").onclick = () => {
+    b.classList.add("on");
+    let corte = false;
+    v.addEventListener("loadedmetadata",()=>{ v.currentTime = desde; },{once:true});
+    // Se detiene una vez al final de su parte; si le dan play de nuevo, sigue con el resto
+    v.addEventListener("timeupdate",()=>{ if (hasta && !corte && v.currentTime>=hasta) { corte = true; v.pause(); } });
+    Object.assign(v,{src:"assets/video.mp4",muted:false,loop:false,controls:true});
+    v.play().catch(()=>{}); v.focus();
+  };
+  ["play","pause","ended"].forEach(e=>v.addEventListener(e,()=>$("#bar").classList.toggle("quiet",[...$$(".vid.on video")].some(o=>!o.paused))));
+  // Al sonar uno, se pausan los demás
+  v.addEventListener("play",()=>{ if (!v.muted) $$(".vid.on video").forEach(o=>o!==v&&o.pause()); });
+});
+// Los clips sin sonido se mueven solo mientras se ven en pantalla
+if (calma) { $("#loop").autoplay = false; $("#loop").pause(); }
+else {
+  const clips = new IntersectionObserver(es=>es.forEach(({target:b,isIntersecting:ve})=>{
+    if (b.classList.contains("on")) return;
+    const v = b.querySelector("video");
+    v.muted = true;
+    ve ? v.play().catch(()=>{}) : v.pause();
+  }),{threshold:.25});
+  $$(".vid").forEach(b=>clips.observe(b));
+}
+
+// Los botones de compra llevan a Hotmart y conservan la campaña de origen (src y sck)
+if (C.hotmartUrl) {
+  const u = new URL(C.hotmartUrl), q = new URLSearchParams(location.search);
+  q.forEach((v,k)=>{ if (/^(utm_|src$|sck$)/.test(k) && !u.searchParams.has(k)) u.searchParams.set(k,v); });
+  if (q.get("utm_source") && !u.searchParams.has("src")) u.searchParams.set("src",q.get("utm_source"));
+  if (q.get("utm_campaign") && !u.searchParams.has("sck")) u.searchParams.set("sck",q.get("utm_campaign"));
+  $$("[data-pay]").forEach(a=>a.href=u.href);
+}
+
+// Contador: hasta finOferta o, con contadorDiario, hasta la medianoche del país de quien visita
+const fin = Date.parse(C.finOferta), fija = fin > Date.now(), diario = !C.finOferta && C.contadorDiario;
+if (fija || diario) {
+  const z = n => String(n).padStart(2,"0"), top = $("#top");
+  const cajas = [...$$(".timer")].map(t=>{
+    t.querySelector("p").textContent = fija ? "La oferta termina en" : "La oferta de hoy acaba en";
+    return [...(fija?["días"]:[]),"horas","min","seg"].map(n=>{ const b = el("b","00"), s = el("span",""); s.append(b,n); t.lastElementChild.append(s); return b; });
+  });
+  top.querySelector("strong").append(`Hoy ${C.simbolo||""}${C.precio||""}`,el("i",` ${C.moneda||""}`));
+  top.querySelector(".say").append(el("i",fija ? "La oferta " : "La oferta de hoy "),el("span",fija ? "termina en" : "acaba en"));
+  const reloj = (fija?["d","h","m","s"]:["h","m","s"]).map(()=>el("b","00"));
+  top.querySelector(".clock").append(...reloj); cajas.push(reloj);
+  if (fija) top.querySelector(".line").hidden = true;
+  const tick = () => {
+    const meta = fija ? fin : new Date().setHours(24,0,0,0), s = Math.max(0,Math.ceil((meta-Date.now())/1000));
+    const v = [...(fija?[Math.floor(s/86400)]:[]),z(Math.floor(s/3600)%24),z(Math.floor(s/60)%60),z(s%60)];
+    cajas.forEach(c=>c.forEach((b,i)=>b.textContent=v[i]));
+    if (!fija) top.style.setProperty("--queda",`${Math.max(2,Math.min(97,s/864))}%`);
+    $$(".timer").forEach(t=>t.hidden=s<=0); top.hidden = s <= 0;
+    if (fija && s<=0) clearInterval(id);
+  };
+  const id = setInterval(tick,1000); tick();
+}
+
+if (C.whatsapp) { $("#wa a").href = `https://wa.me/${C.whatsapp.replace(/\D/g,"")}?text=${encodeURIComponent(C.whatsappMensaje||"")}`; $("#wa").hidden = false; }
+[["Privacidad",C.privacidadUrl],["Términos",C.terminosUrl]].forEach(([t,h])=>{ if (h) $("#legal").append(Object.assign(el("a",t),{href:h})); });
+
+const cupos = Number(C.cuposDisponibles) || 0, quedan = cupos===1 ? "Queda 1 cupo" : `Quedan ${cupos} cupos`;
+if (cupos) { $("#bar .left").textContent = quedan; $("#bar .left").hidden = false; }
+
+// Notificaciones: primero ventas y cupos reales de config.js, luego datos del taller
+const hace = f => { const m = Math.round((Date.now()-f)/60000), p = (n,a,b) => `hace ${n} ${n===1?a:b}`;
+  return m<2 ? "hace un momento" : m<60 ? p(m,"minuto","minutos") : m<1440 ? p(Math.floor(m/60),"hora","horas") : p(Math.floor(m/1440),"día","días"); };
+const avisos = [
+  ...(C.ventas||[]).map(v=>({...v,f:Date.parse(v.fecha)})).filter(v=>v.f<=Date.now() && Date.now()-v.f<30*864e5)
+    .map(v=>["cheesecake",`${v.nombre}${v.ciudad?`, de ${v.ciudad}`:""}`,`Compró el taller ${hace(v.f)}`]),
+  cupos && ["cupcakes",quedan,"Asegura el tuyo antes de que se agoten."],
+  antes && ["torta",`Hoy por ${precio}`,`Antes ${antes}. Un solo pago.`],
+  ["galleta","6 bonos incluidos","Vienen con tu inscripción, sin pagar más."],
+  ["cupcakes","7 días de garantía","Si no te gusta, te devolvemos tu dinero."]
+].filter(Boolean);
+const toast = $("#toast"); let turno = 0, enPago = false, cerrado = false;
+const ocupado = () => enPago || document.hidden || [...$$(".vid.on video")].some(v=>!v.paused);
+const avisar = () => {
+  if (cerrado || turno >= avisos.length) return;
+  if (ocupado()) return setTimeout(avisar,4000);
+  const [img,t,x] = avisos[turno++];
+  toast.querySelector("img").src = `assets/${img}.webp`;
+  toast.querySelector("b").textContent = t; toast.querySelector("span").textContent = x;
+  toast.classList.add("on");
+  setTimeout(()=>{ toast.classList.remove("on"); setTimeout(avisar,14000); },6000);
+};
+toast.querySelector("button").onclick = () => { cerrado = true; toast.classList.remove("on"); };
+setTimeout(avisar,7000);
+new IntersectionObserver(([e])=>{ enPago = e.isIntersecting; if (enPago) toast.classList.remove("on"); }).observe($("#pago"));
+
+// La oferta flotante aparece al pasar la portada y se oculta donde ya hay precio
+const seen = new Map(), io = new IntersectionObserver(es=>{ es.forEach(e=>seen.set(e.target,e.isIntersecting)); $("#bar").classList.toggle("on",![...seen.values()].some(Boolean)); });
+[".buy","#oferta",".end"].forEach(s=>io.observe($(s)));
+}
+</script>
+</body>
+</html>
