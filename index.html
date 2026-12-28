@@ -339,6 +339,8 @@ footer nav a{padding:10px 0}
   .food figcaption{left:0;right:0;width:fit-content;max-width:calc(100% - 16px);margin-inline:auto}
 }
 </style>
+<!-- Con ?demo en el enlace: notificaciones de ejemplo rotuladas, sin pixel y sin compra real -->
+<script>window.DEMO = new URLSearchParams(location.search).has("demo"); if (DEMO) window.fbq = () => {};</script>
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -513,6 +515,7 @@ src="https://www.facebook.com/tr?id=1649387193141780&ev=PageView&noscript=1"
 <div id="toast"><img alt="" width="62" height="62" src="assets/torta.webp"><div role="status"><b></b><span></span></div><button type="button" aria-label="Cerrar notificaciones">×</button></div>
 
 <script src="config.js"></script>
+<script>if (DEMO) document.write('<script src="demo.js"><\/script>');</script>
 <script>
 {
 const C = window.CONFIG || {}, $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
